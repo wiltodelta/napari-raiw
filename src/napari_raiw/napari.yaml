@@ -1,0 +1,11 @@
+name: napari-raiw
+display_name: RAIW image source
+schema_version: 0.2.1
+contributions:
+  commands:
+    - id: napari-raiw.heatmap
+      title: Inspect AI image source
+      python_name: napari_raiw.widget:SourceWidget
+  widgets:
+    - command: napari-raiw.heatmap
+      display_name: AI source heatmap

@@ -20,6 +20,8 @@ jobs:
           python-version: '3.12'
       - run: uv build
       - run: uvx twine check --strict dist/*
+      - name: Install Qt runtime libraries
+        run: sudo apt-get update && sudo apt-get install -y libegl1 libgl1 libxkbcommon0
       - run: uv run --no-project --with dist/*.whl --with PyQt6 --with pytest python -B -m pytest -q
         env:
           QT_QPA_PLATFORM: offscreen

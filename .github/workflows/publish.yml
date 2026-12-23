@@ -4,6 +4,15 @@ on:
     branches: [main]
     tags: ['v*']
   pull_request:
+    paths-ignore:
+      - ".claude/**"
+      - "docs/**"
+      - "README.md"
+      - "CLAUDE.md"
+
+concurrency:
+  group: publish-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
   contents: read

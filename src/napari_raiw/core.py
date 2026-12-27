@@ -26,7 +26,7 @@ def project(grid, size):
     if scores.shape != (24, 24) or not np.all((scores >= 0) & (scores <= 1)):
         raise ValueError("The classifier returned no usable 24 × 24 heatmap.")
     w, h = size
-    # Match the pinned model's center crop and 384-pixel padded canvas.
+    # Match the v12 model's center crop and 384-pixel padded canvas.
     cw, ch = w, h
     if w > h * 2.333333:
         cw = max(384, round(h * 2.333333))

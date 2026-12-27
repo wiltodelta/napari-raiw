@@ -27,7 +27,7 @@ preserve the legend. The plugin uses raw pixels, ignoring display adjustments.
 Purple indicates a low patch score and yellow a high one. The grid has 24 × 24
 cells. Scores are local model responses, not calibrated probabilities of editing.
 Transparent areas have no score. The plugin reverses the padded resize and center
-crop used by the pinned classifier. Very wide or tall images may lose coverage
+crop used by the v12 classifier. Very wide or tall images may lose coverage
 at both ends. Check this geometry before upgrading the classifier.
 
 The map cannot locate precise edit boundaries, prove authorship or verify

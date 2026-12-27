@@ -4,13 +4,19 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "napari-raiw"
-version = "0.1.0"
+version = "0.1.1"
 license = "MIT"
 description = "Explore local AI image source scores as a patch heatmap in napari"
 readme = "README.md"
 requires-python = ">=3.11"
 classifiers = ["Framework :: napari", "Programming Language :: Python :: 3"]
-dependencies = ["napari>=0.6", "numpy", "Pillow", "qtpy", "raiw-source-classify==0.13.0"]
+dependencies = ["napari>=0.6", "numpy", "Pillow", "qtpy", "raiw-source-classify>=0.13.0"]
+
+[project.urls]
+Homepage = "https://github.com/wiltodelta/napari-raiw"
+Repository = "https://github.com/wiltodelta/napari-raiw"
+Issues = "https://github.com/wiltodelta/napari-raiw/issues"
+"Source Classifier" = "https://github.com/wiltodelta/raiw-source-classify"
 
 [project.entry-points."napari.manifest"]
 napari-raiw = "napari_raiw:napari.yaml"

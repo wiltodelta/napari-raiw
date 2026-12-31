@@ -1,13 +1,25 @@
 # RAIW image source for napari
 
+[![PyPI](https://img.shields.io/pypi/v/napari-raiw?logo=pypi&logoColor=white)](https://pypi.org/project/napari-raiw/)
+[![Build](https://github.com/wiltodelta/napari-raiw/actions/workflows/publish.yml/badge.svg)](https://github.com/wiltodelta/napari-raiw/actions/workflows/publish.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Inspect the spatial signal behind an AI image source classification. The plugin
 adds a translucent layer above the original and reports the model's source label
 and image-level synthetic score. An unknown label means the classifier abstained.
 
-## Install locally
+By [Victor Kuznetsov](https://wiltodelta.com/) · napari plugin for [raiw-source-classify](https://github.com/wiltodelta/raiw-source-classify)
 
-Use a Python 3.12 environment with napari and a Qt binding. For a fresh environment,
-run these commands in the unpacked project directory.
+## Install
+
+Use a Python 3.11+ environment with napari and a Qt binding (such as `PyQt6`):
+
+```sh
+pip install napari-raiw PyQt6
+napari
+```
+
+To install from a local checkout instead:
 
 ```sh
 python -m pip install PyQt6 .
@@ -53,3 +65,7 @@ QT_QPA_PLATFORM=offscreen python -B -m pytest -q
 The live test runs only with the weights variable set. It uses synthetic pixels.
 The other tests cover input validation, spatial alignment and installed widget
 discovery with simulated inference.
+
+## License
+
+MIT License. See [LICENSE](LICENSE) for details. Made by [Victor Kuznetsov](https://wiltodelta.com/).
